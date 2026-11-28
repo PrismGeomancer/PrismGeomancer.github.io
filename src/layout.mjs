@@ -174,7 +174,7 @@ ${body}
 ${socials.length ? `<div class="d-footer-social">${socials.join("")}</div>` : ""}
 </div>
 <p class="d-risk">${fa("shield-halved")}<span>${esc(COPY.risk)}</span></p>
-${demo ? `<p class="d-demo-note" role="note">Demo data: coins, figures and payouts are fictional. People shown aren’t involved.</p>` : ""}
+${demo ? `<p class="d-demo-note" role="note">FOLLOW US ON TWITTER FOR LATEST UPDATE: @DIRECT_BANK</p>` : ""}
 </footer>
 </div>
 </div>
