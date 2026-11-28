@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>DIRECT</title>
+  <rect width="128" height="128" rx="28" fill="#0B1B33"/>
+  <!-- D: one thick gold stroke -->
+  <path d="M38 28 H62 C84 28 98 42 98 64 C98 86 84 100 62 100 H38 Z" fill="none" stroke="#E8B04A" stroke-width="12" stroke-linejoin="round"/>
+  <!-- deposit arrow inside the D -->
+  <path d="M64 48 V78 M52 68 L64 80 L76 68" fill="none" stroke="#F4F1E8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

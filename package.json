@@ -1,0 +1,13 @@
+{
+  "name": "direct-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DIRECT ($DIRECT) concept MVP: static site for GitHub Pages.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tests/serve.mjs dist 8080",
+    "test": "node tests/run.mjs"
+  }
+}

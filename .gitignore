@@ -1,0 +1,5 @@
+dist/
+node_modules/
+.DS_Store
+# Saved copy of the original template (third-party page, includes its analytics script). Not part of the site.
+reference/
